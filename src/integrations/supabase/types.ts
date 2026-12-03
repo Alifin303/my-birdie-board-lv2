@@ -22,6 +22,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string
@@ -45,6 +46,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           added_at?: string
           course_id: number
@@ -75,6 +77,7 @@ export type Database = {
           id: string
           notes: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -102,6 +105,7 @@ export type Database = {
           updated_at: string
           yards: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           handicap?: number | null
@@ -141,6 +145,7 @@ export type Database = {
           reason: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           api_course_id: string
           created_at?: string
@@ -168,6 +173,7 @@ export type Database = {
           results_found: number | null
           searched_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: number
@@ -193,6 +199,7 @@ export type Database = {
           paused_reason: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           lock_until?: string | null
@@ -216,6 +223,7 @@ export type Database = {
           sort_order: number
           term: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           region: string
@@ -239,6 +247,7 @@ export type Database = {
           day: string
           requests: number
         }
+        ComputedFields: never
         Insert: {
           day: string
           requests?: number
@@ -264,6 +273,7 @@ export type Database = {
           updated_at: string
           yards: number | null
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           course_id: number
@@ -318,6 +328,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           api_course_id?: string | null
           city?: string | null
@@ -362,6 +373,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cancel_at_period_end?: boolean | null
           created_at?: string
@@ -398,6 +410,7 @@ export type Database = {
           updated_at: string | null
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -442,6 +455,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           course_id: number
           created_at?: string
@@ -496,6 +510,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role?: Database["public"]["Enums"]["app_role"]
@@ -519,7 +534,7 @@ export type Database = {
       }
       add_course_import_usage: { Args: { _n: number }; Returns: number }
       get_public_courses: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           average_score: number
           city: string
@@ -548,8 +563,14 @@ export type Database = {
         Args: { p_action: string; p_details?: Json; p_user_id: string }
         Returns: string
       }
-      recalculate_all_handicaps: { Args: never; Returns: undefined }
-      recalculate_all_stableford_scores: { Args: never; Returns: undefined }
+      recalculate_all_handicaps: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
+      recalculate_all_stableford_scores: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
     }
     Enums: {
       app_role: "admin" | "user"
