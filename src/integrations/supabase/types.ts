@@ -533,6 +533,24 @@ export type Database = {
         Returns: boolean
       }
       add_course_import_usage: { Args: { _n: number }; Returns: number }
+      get_course_leaderboard_rounds: {
+        Args: { _course_id: number }
+        Returns: {
+          date: string
+          gross_score: number
+          handicap_at_posting: number
+          hole_scores: Json
+          holes_played: number
+          id: number
+          net_score: number
+          stableford_gross: number
+          stableford_net: number
+          tee_name: string
+          to_par_gross: number
+          to_par_net: number
+          user_id: string
+        }[]
+      }
       get_public_courses: {
         Args: Record<PropertyKey, never>
         Returns: {

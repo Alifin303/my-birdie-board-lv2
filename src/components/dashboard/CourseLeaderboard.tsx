@@ -79,11 +79,8 @@ export const CourseLeaderboard = ({
   
   const fetchAvailableTees = async () => {
     try {
-      const { data, error } = await supabase
-        .from('rounds')
-        .select('tee_name')
-        .eq('course_id', courseId)
-        .not('tee_name', 'is', null);
+      const { data: all, error } = await supabase.rpc('get_course_leaderboard_rounds', { _course_id: courseId });
+      const data = (all || []).filter((r: any) => r.tee_name != null);
         
       if (error) throw error;
       
@@ -99,11 +96,8 @@ export const CourseLeaderboard = ({
   
   const fetchAvailableYears = async () => {
     try {
-      const { data, error } = await supabase
-        .from('rounds')
-        .select('date')
-        .eq('course_id', courseId)
-        .order('date', { ascending: false });
+      const { data: all, error } = await supabase.rpc('get_course_leaderboard_rounds', { _course_id: courseId });
+      const data = [...(all || [])].sort((a: any, b: any) => new Date(b.date).getTime() - new Date(a.date).getTime());
         
       if (error) throw error;
       
@@ -190,42 +184,16 @@ export const CourseLeaderboard = ({
         };
       }
       
-      let query = supabase
-        .from('rounds')
-        .select(`
-          id,
-          date,
-          gross_score,
-          net_score,
-          to_par_gross,
-          to_par_net,
-          stableford_gross,
-          stableford_net,
-          user_id,
-          tee_name,
-          holes_played,
-          handicap_at_posting,
-          hole_scores
-        `)
-        .eq('course_id', courseId);
-        
-      if (selectedTee) {
-        query = query.eq('tee_name', selectedTee);
-      }
-      
-      // Apply round type filtering at database level for actual round types
-      if (roundType === '18holes') {
-        query = query.eq('holes_played', 18);
-      }
-      // For front9 and back9, we'll handle filtering after we get the data
-      // since we need to include both 9-hole rounds and portions of 18-hole rounds
-      
-      if (dateRange !== 'all-time') {
-        query = query.filter('date', 'gte', (dateFilter as any).gte)
-                    .filter('date', 'lte', (dateFilter as any).lte);
-      }
-      
-      const { data: roundsData, error: roundsError } = await query;
+      const { data: allRounds, error: roundsError } = await supabase.rpc('get_course_leaderboard_rounds', { _course_id: courseId });
+      const roundsData = (allRounds || []).filter((r: any) => {
+        if (selectedTee && r.tee_name !== selectedTee) return false;
+        if (roundType === '18holes' && r.holes_played !== 18) return false;
+        if (dateRange !== 'all-time') {
+          const t = new Date(r.date).getTime();
+          if (t < new Date((dateFilter as any).gte).getTime() || t > new Date((dateFilter as any).lte).getTime()) return false;
+        }
+        return true;
+      });
       
       if (roundsError) throw roundsError;
       
