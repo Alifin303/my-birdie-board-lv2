@@ -226,6 +226,11 @@ export default function NomadicGolferScoringGuide() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/blog/essex-golf-bucket-list" className="text-primary hover:underline">
+                    → 5 Essex Golf Courses Worth Adding to Your Bucket List
+                  </Link>
+                </li>
+                <li>
                   <Link to="/blog/how-to-calculate-golf-handicap" className="text-primary hover:underline">
                     → How to Calculate Your Golf Handicap
                   </Link>

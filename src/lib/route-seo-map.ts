@@ -179,6 +179,12 @@ export const routeSEOMap: Record<string, RouteSEO> = {
     keywords: 'nomadic golfer, golf handicap without club membership, iGolf handicap, OpenPlay handicap, track golf scores without home club',
     ogType: 'article',
   },
+  '/blog/essex-golf-bucket-list': {
+    title: '5 Essex Golf Courses Worth Adding to Your Bucket List',
+    description: 'Five Essex golf courses worth adding to your bucket list, from Harry Colt\'s Thorndon Park to Henry Cotton\'s first ever design at Abridge.',
+    keywords: 'Essex golf courses, best golf courses in Essex, Essex golf bucket list, Thorndon Park, Orsett, Chelmsford, Chigwell, Abridge',
+    ogType: 'article',
+  },
   '/blog/track-golf-courses-played': {
     title: 'Build Your Golf Bucket List: Track Every Course You\'ve Played | MyBirdieBoard',
     description: 'Turn every round into a pin on your personal golf map. Learn how to track the courses you\'ve played, build a golf bucket list, and keep a lifelong record of your golf travels.',

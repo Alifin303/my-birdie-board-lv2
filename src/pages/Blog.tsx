@@ -10,6 +10,16 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 
 const blogPosts = [
   {
+    id: "essex-golf-bucket-list",
+    title: "5 Essex Golf Courses Worth Adding to Your Bucket List",
+    description: "Five Essex golf courses worth adding to your bucket list, from Harry Colt's Thorndon Park to Henry Cotton's first ever design at Abridge.",
+    excerpt: "Open qualifying venues, Colt and Braid layouts and rare heathland: five Essex courses worth putting on your list, counted down from five to one.",
+    date: "2026-12-03",
+    readTime: "3 min read",
+    tags: ["Golf Travel", "Golf Bucket List"],
+    link: "/blog/essex-golf-bucket-list"
+  },
+  {
     id: "nomadic-golfer-scoring-guide",
     title: "The Nomadic Golfer's Guide to Tracking Scores and Handicap (Without a Home Club)",
     description: "No home club, no problem. Here's how nomadic golfers can keep an accurate handicap and a real record of every course they've played.",

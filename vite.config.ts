@@ -37,6 +37,7 @@ const prerenderRoutes = [
   '/blog/what-is-a-good-golf-score',
   '/blog/journal-18-meets-mybirdieboard',
   '/blog/track-golf-courses-played',
+  '/blog/essex-golf-bucket-list',
   '/blog/nomadic-golfer-scoring-guide',
 
   // Guides
