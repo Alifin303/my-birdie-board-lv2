@@ -131,6 +131,7 @@ export default function EssexGolfBucketList() {
 
               <h2>Related reading</h2>
               <ul>
+                <li><Link to="/blog/kent-golf-bucket-list" className={link}>5 Kent Golf Courses Worth Adding to Your Bucket List</Link></li>
                 <li><Link to="/blog/track-golf-courses-played" className={link}>Build Your Golf Bucket List: Track Every Course You've Played</Link></li>
                 <li><Link to="/blog/nomadic-golfer-scoring-guide" className={link}>The Nomadic Golfer's Guide to Tracking Scores and Handicap</Link></li>
                 <li><Link to="/blog/course-leaderboards" className={link}>Golf Course Leaderboards: Compete Without Playing Together</Link></li>

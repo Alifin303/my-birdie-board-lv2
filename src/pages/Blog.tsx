@@ -10,6 +10,16 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 
 const blogPosts = [
   {
+    id: "kent-golf-bucket-list",
+    title: "5 Kent Golf Courses Worth Adding to Your Bucket List",
+    description: "Five Kent golf courses for your bucket list, from Open Championship hosts at Sandwich and Deal to a clifftop gem at North Foreland.",
+    excerpt: "Open venues at Sandwich and Deal, a classic links on the dunes and a clifftop gem: five Kent courses worth putting on your list, counted down from five to one.",
+    date: "2026-12-04",
+    readTime: "3 min read",
+    tags: ["Golf Travel", "Golf Bucket List"],
+    link: "/blog/kent-golf-bucket-list"
+  },
+  {
     id: "essex-golf-bucket-list",
     title: "5 Essex Golf Courses Worth Adding to Your Bucket List",
     description: "Five Essex golf courses worth adding to your bucket list, from Harry Colt's Thorndon Park to Henry Cotton's first ever design at Abridge.",

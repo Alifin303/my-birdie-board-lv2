@@ -179,6 +179,12 @@ export const routeSEOMap: Record<string, RouteSEO> = {
     keywords: 'nomadic golfer, golf handicap without club membership, iGolf handicap, OpenPlay handicap, track golf scores without home club',
     ogType: 'article',
   },
+  '/blog/kent-golf-bucket-list': {
+    title: '5 Kent Golf Courses Worth Adding to Your Bucket List',
+    description: 'Five Kent golf courses for your bucket list, from Open Championship hosts at Sandwich and Deal to a clifftop gem at North Foreland.',
+    keywords: 'Kent golf courses, best golf courses in Kent, Kent golf bucket list, Royal St George\'s, Royal Cinque Ports, Prince\'s, Littlestone, North Foreland',
+    ogType: 'article',
+  },
   '/blog/essex-golf-bucket-list': {
     title: '5 Essex Golf Courses Worth Adding to Your Bucket List',
     description: 'Five Essex golf courses worth adding to your bucket list, from Harry Colt\'s Thorndon Park to Henry Cotton\'s first ever design at Abridge.',

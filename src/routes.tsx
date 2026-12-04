@@ -39,6 +39,7 @@ import WhatIsAGoodGolfScore from '@/pages/blog/WhatIsAGoodGolfScore'
 import Journal18MeetsBirdieBoard from '@/pages/blog/Journal18MeetsBirdieBoard'
 import TrackGolfCoursesPlayed from '@/pages/blog/TrackGolfCoursesPlayed'
 import EssexGolfBucketList from '@/pages/blog/EssexGolfBucketList'
+import KentGolfBucketList from '@/pages/blog/KentGolfBucketList'
 import NomadicGolferScoringGuide from '@/pages/blog/NomadicGolferScoringGuide'
 
 // Guide pages - static imports for SSG
@@ -139,6 +140,7 @@ export const routes: RouteRecord[] = [
   { path: '/blog/golf-scoring-terms', element: P(<GolfScoringTerms />), errorElement: <RouteErrorFallback /> },
   { path: '/blog/what-is-a-good-golf-score', element: P(<WhatIsAGoodGolfScore />), errorElement: <RouteErrorFallback /> },
   { path: '/blog/journal-18-meets-mybirdieboard', element: P(<Journal18MeetsBirdieBoard />), errorElement: <RouteErrorFallback /> },
+  { path: '/blog/kent-golf-bucket-list', element: P(<KentGolfBucketList />), errorElement: <RouteErrorFallback /> },
   { path: '/blog/essex-golf-bucket-list', element: P(<EssexGolfBucketList />), errorElement: <RouteErrorFallback /> },
   { path: '/blog/track-golf-courses-played', element: P(<TrackGolfCoursesPlayed />), errorElement: <RouteErrorFallback /> },
   { path: '/blog/nomadic-golfer-scoring-guide', element: P(<NomadicGolferScoringGuide />), errorElement: <RouteErrorFallback /> },
